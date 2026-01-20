@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Country Headlines</title>
+    <link rel="stylesheet" href="./styles.css"/>
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <div class="logo">🗞️</div>
+        <div>
+          <h1>Top Headlines</h1>
+          <p class="sub">Pick a country, fetch top news, skim fast.</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="control">
+          <label for="countrySelect">Country</label>
+          <select id="countrySelect"></select>
+        </div>
+
+        <div class="control">
+          <label for="categorySelect">Category</label>
+          <select id="categorySelect">
+            <option value="">general</option>
+            <option value="business">business</option>
+            <option value="entertainment">entertainment</option>
+            <option value="health">health</option>
+            <option value="science">science</option>
+            <option value="sports">sports</option>
+            <option value="technology">technology</option>
+          </select>
+        </div>
+
+        <button id="fetchBtn" class="btn">Fetch headlines</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section>
+        <h2 class="sectionTitle">Quick country pick</h2>
+        <div id="countryCards" class="countryCards"></div>
+      </section>
+
+      <section class="resultsSection">
+        <div class="resultsHeader">
+          <h2 class="sectionTitle">Results</h2>
+          <div id="status" class="status"></div>
+        </div>
+
+        <div id="newsGrid" class="newsGrid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Powered by NewsAPI</span>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
